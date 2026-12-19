@@ -46,16 +46,18 @@
   .fullname{color:var(--soft);font-weight:500;font-size:16px}
 
   /* ---------- magic hat ---------- */
-  .stage{position:relative;margin:14px auto 0;width:230px;cursor:pointer;user-select:none;border:none;background:none;display:block}
+  .stage{position:relative;margin:6px auto 0;width:250px;cursor:pointer;user-select:none;border:none;background:none;display:block}
   .stage:focus-visible{outline:3px dashed var(--purple);outline-offset:6px;border-radius:20px}
   .stage svg{width:100%;height:auto;display:block;overflow:visible}
-  #rabbit{transform:translateY(118px);transition:transform .7s cubic-bezier(.28,1.55,.5,1)}
+  #rabbit{transform:translateY(190px);transition:transform .7s cubic-bezier(.28,1.55,.5,1)}
   .popped #rabbit{transform:translateY(0)}
   #hat{transform-origin:100px 170px}
   .wobble #hat{animation:wobble .5s ease}
   @keyframes wobble{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}60%{transform:rotate(6deg)}}
   #wand{transform-origin:178px 70px;transition:transform .35s ease}
   .wobble #wand{transform:rotate(-28deg)}
+  #wand{transition:transform .35s ease,opacity .3s}
+  .popped #wand{opacity:0}
   .hint{margin-top:2px;font-weight:700;color:var(--pink);font-size:18px;min-height:28px}
   .hint .pulse{display:inline-block;animation:pulse 1.4s ease-in-out infinite}
   @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
@@ -113,9 +115,9 @@
   <h1>Pugazh is<br>turning <span class="five">5</span></h1>
 
   <button class="stage" id="stage" type="button" aria-label="Tap the magic hat">
-    <svg viewBox="0 0 220 230" aria-hidden="true">
+    <svg viewBox="0 -70 220 300" aria-hidden="true">
       <defs>
-        <clipPath id="above-brim"><rect x="0" y="-40" width="220" height="168"/></clipPath>
+        <clipPath id="above-brim"><rect x="-20" y="-90" width="260" height="218"/></clipPath>
       </defs>
       <!-- sparkles -->
       <g fill="#FFC93C">
@@ -129,16 +131,7 @@
         <!-- rabbit, clipped so it only shows above the brim -->
         <g clip-path="url(#above-brim)">
           <g id="rabbit">
-            <ellipse cx="86" cy="46" rx="10" ry="30" fill="#fff" stroke="#E6DDF5" stroke-width="2" transform="rotate(-10 86 46)"/>
-            <ellipse cx="86" cy="48" rx="4.5" ry="20" fill="#FFB3CF" transform="rotate(-10 86 48)"/>
-            <ellipse cx="116" cy="46" rx="10" ry="30" fill="#fff" stroke="#E6DDF5" stroke-width="2" transform="rotate(12 116 46)"/>
-            <ellipse cx="116" cy="48" rx="4.5" ry="20" fill="#FFB3CF" transform="rotate(12 116 48)"/>
-            <circle cx="100" cy="98" r="32" fill="#fff" stroke="#E6DDF5" stroke-width="2"/>
-            <circle cx="89" cy="93" r="4.5" fill="#2B2350"/><circle cx="90.5" cy="91.5" r="1.4" fill="#fff"/>
-            <circle cx="111" cy="93" r="4.5" fill="#2B2350"/><circle cx="112.5" cy="91.5" r="1.4" fill="#fff"/>
-            <ellipse cx="100" cy="103" rx="4" ry="3" fill="#FF6FA5"/>
-            <path d="M94 109 q6 6 12 0" stroke="#2B2350" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-            <circle cx="80" cy="106" r="5" fill="#FFD0E1"/><circle cx="120" cy="106" r="5" fill="#FFD0E1"/>
+            <image href="pugazh.png" x="10" y="-52" width="200" height="200" preserveAspectRatio="xMidYMid meet"/>
           </g>
         </g>
         <!-- hat body (upside-down top hat) -->
@@ -229,7 +222,7 @@
     var popped = stage.classList.toggle('popped');
     stage.classList.remove('wobble'); void stage.offsetWidth; stage.classList.add('wobble');
     if (popped){
-      hint.innerHTML = '🐰 Hello! See you on Sunday!';
+      hint.innerHTML = '👋 Hi! See you on Sunday!';
       setTimeout(confetti, 250);
     } else {
       hint.innerHTML = '<span class="pulse">👆 Tap again!</span>';
