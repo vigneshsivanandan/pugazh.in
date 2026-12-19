@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pugazh is turning 5! 🎩</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Come celebrate with a magic show and yummy food. Sat 20 Dec, 5–7 PM, A4 303.">
+<meta property="og:title" content="Pugazh is turning 5! 🎩🐰">
+<meta property="og:description" content="A little magic show + yummy food. Sat 20 Dec, 5–7 PM, A4 303, SNN Raj Greenbay.">
+<meta name="theme-color" content="#7B4BEA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --purple:#7B4BEA; --purple-d:#4B2A9E; --pink:#FF6FA5; --yellow:#FFC93C;
+    --teal:#18B6A6; --orange:#FF8A3D; --ink:#2B2350; --soft:#6B6390;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{min-height:100%}
+  body{
+    font-family:'Baloo 2',system-ui,-apple-system,'Segoe UI',sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(circle at 12% 8%, #FFE3EE 0 18%, transparent 19%),
+      radial-gradient(circle at 92% 22%, #DDF3FF 0 14%, transparent 15%),
+      radial-gradient(circle at 85% 88%, #FFF1C7 0 16%, transparent 17%),
+      linear-gradient(180deg,#FFF4FA 0%,#F1EBFF 55%,#E7F7FF 100%);
+    background-attachment:fixed;
+    overflow-x:hidden;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .sky{position:fixed;inset:0;pointer-events:none;z-index:0}
+  .sky span{position:absolute;font-size:22px;opacity:.75;animation:float 6s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-14px) rotate(8deg)}}
+
+  main{position:relative;z-index:1;max-width:460px;margin:0 auto;padding:28px 18px 40px;text-align:center}
+
+  .tag{display:inline-block;background:#fff;color:var(--purple);font-weight:700;
+       padding:4px 16px;border-radius:999px;box-shadow:0 3px 0 #E2D8FF;font-size:15px;letter-spacing:.3px}
+
+  h1{font-size:clamp(38px,11vw,54px);line-height:1.02;margin:14px 0 2px;font-weight:800;color:var(--purple-d)}
+  h1 .five{display:inline-grid;place-items:center;width:1.25em;height:1.25em;border-radius:50%;
+           background:var(--yellow);color:var(--ink);transform:rotate(-8deg);box-shadow:0 5px 0 #E8A800;margin-left:4px}
+  .fullname{color:var(--soft);font-weight:500;font-size:16px}
+
+  /* ---------- magic hat ---------- */
+  .stage{position:relative;margin:14px auto 0;width:230px;cursor:pointer;user-select:none;border:none;background:none;display:block}
+  .stage:focus-visible{outline:3px dashed var(--purple);outline-offset:6px;border-radius:20px}
+  .stage svg{width:100%;height:auto;display:block;overflow:visible}
+  #rabbit{transform:translateY(118px);transition:transform .7s cubic-bezier(.28,1.55,.5,1)}
+  .popped #rabbit{transform:translateY(0)}
+  #hat{transform-origin:100px 170px}
+  .wobble #hat{animation:wobble .5s ease}
+  @keyframes wobble{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}60%{transform:rotate(6deg)}}
+  #wand{transform-origin:178px 70px;transition:transform .35s ease}
+  .wobble #wand{transform:rotate(-28deg)}
+  .hint{margin-top:2px;font-weight:700;color:var(--pink);font-size:18px;min-height:28px}
+  .hint .pulse{display:inline-block;animation:pulse 1.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+
+  .lead{font-size:19px;line-height:1.4;margin:10px 4px 18px;color:var(--ink)}
+
+  /* ---------- details card ---------- */
+  .card{background:#fff;border-radius:26px;padding:8px 18px;box-shadow:0 10px 0 #E4DCFF,0 18px 40px rgba(75,42,158,.12);text-align:left}
+  .row{display:flex;gap:14px;align-items:center;padding:13px 0;border-bottom:2px dashed #EEE8FF}
+  .row:last-child{border-bottom:none}
+  .ic{flex:0 0 46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:24px}
+  .row b{display:block;font-size:19px;line-height:1.15}
+  .row small{display:block;color:var(--soft);font-size:15px;line-height:1.25}
+
+  .count{display:flex;justify-content:center;gap:10px;margin:24px 0 6px}
+  .count div{background:var(--purple);color:#fff;border-radius:16px;min-width:66px;padding:8px 6px 4px;box-shadow:0 5px 0 var(--purple-d)}
+  .count div:nth-child(2){background:var(--pink);box-shadow:0 5px 0 #D94C84}
+  .count div:nth-child(3){background:var(--teal);box-shadow:0 5px 0 #0E8C80}
+  .count div:nth-child(4){background:var(--orange);box-shadow:0 5px 0 #D96A20}
+  .count b{display:block;font-size:28px;line-height:1}
+  .count span{font-size:12px;letter-spacing:.5px;text-transform:uppercase;opacity:.9}
+  .countnote{color:var(--soft);font-size:15px;min-height:22px}
+
+  .btn{display:inline-flex;align-items:center;gap:8px;margin-top:18px;border:none;cursor:pointer;
+       font:700 18px 'Baloo 2',system-ui,sans-serif;color:var(--ink);background:var(--yellow);
+       padding:12px 24px;border-radius:999px;box-shadow:0 5px 0 #E8A800;transition:transform .1s}
+  .btn:active{transform:translateY(3px);box-shadow:0 2px 0 #E8A800}
+
+  footer{margin-top:30px;color:var(--soft);font-size:16px;line-height:1.4}
+  footer b{display:block;color:var(--purple-d);font-size:17px;line-height:1.3}
+  footer .from{display:block;margin-top:10px;font-size:15px}
+
+  .confetti{position:fixed;top:0;left:0;width:10px;height:14px;border-radius:3px;pointer-events:none;z-index:5}
+
+  @media (prefers-reduced-motion: reduce){
+    .sky span,.hint .pulse{animation:none}
+    #rabbit{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="sky" aria-hidden="true">
+  <span style="left:6%;top:14%">⭐</span>
+  <span style="left:86%;top:9%;animation-delay:-2s">🎈</span>
+  <span style="left:90%;top:52%;animation-delay:-4s">✨</span>
+  <span style="left:4%;top:60%;animation-delay:-1s">🎈</span>
+  <span style="left:12%;top:88%;animation-delay:-3s">⭐</span>
+  <span style="left:80%;top:84%;animation-delay:-5s">🪄</span>
+</div>
+
+<main>
+  <span class="tag">You're invited! 💌</span>
+
+  <h1>Pugazh is<br>turning <span class="five">5</span></h1>
+
+  <button class="stage" id="stage" type="button" aria-label="Tap the magic hat">
+    <svg viewBox="0 0 220 230" aria-hidden="true">
+      <defs>
+        <clipPath id="above-brim"><rect x="0" y="-40" width="220" height="168"/></clipPath>
+      </defs>
+      <!-- sparkles -->
+      <g fill="#FFC93C">
+        <path d="M30 40 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/>
+        <path d="M190 120 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="#FF6FA5"/>
+        <path d="M24 150 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="#18B6A6"/>
+      </g>
+      <g id="hat">
+        <!-- inside of hat opening (back) -->
+        <ellipse cx="100" cy="128" rx="58" ry="12" fill="#1C1633"/>
+        <!-- rabbit, clipped so it only shows above the brim -->
+        <g clip-path="url(#above-brim)">
+          <g id="rabbit">
+            <ellipse cx="86" cy="46" rx="10" ry="30" fill="#fff" stroke="#E6DDF5" stroke-width="2" transform="rotate(-10 86 46)"/>
+            <ellipse cx="86" cy="48" rx="4.5" ry="20" fill="#FFB3CF" transform="rotate(-10 86 48)"/>
+            <ellipse cx="116" cy="46" rx="10" ry="30" fill="#fff" stroke="#E6DDF5" stroke-width="2" transform="rotate(12 116 46)"/>
+            <ellipse cx="116" cy="48" rx="4.5" ry="20" fill="#FFB3CF" transform="rotate(12 116 48)"/>
+            <circle cx="100" cy="98" r="32" fill="#fff" stroke="#E6DDF5" stroke-width="2"/>
+            <circle cx="89" cy="93" r="4.5" fill="#2B2350"/><circle cx="90.5" cy="91.5" r="1.4" fill="#fff"/>
+            <circle cx="111" cy="93" r="4.5" fill="#2B2350"/><circle cx="112.5" cy="91.5" r="1.4" fill="#fff"/>
+            <ellipse cx="100" cy="103" rx="4" ry="3" fill="#FF6FA5"/>
+            <path d="M94 109 q6 6 12 0" stroke="#2B2350" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+            <circle cx="80" cy="106" r="5" fill="#FFD0E1"/><circle cx="120" cy="106" r="5" fill="#FFD0E1"/>
+          </g>
+        </g>
+        <!-- hat body (upside-down top hat) -->
+        <path d="M44 128 L54 206 Q100 218 146 206 L156 128 Z" fill="#2B2350"/>
+        <path d="M49 162 Q100 172 151 162 L148 184 Q100 194 52 184 Z" fill="#FF6FA5"/>
+        <path d="M60 140 L64 196" stroke="#fff" stroke-opacity=".12" stroke-width="7" stroke-linecap="round"/>
+        <!-- front of brim -->
+        <path d="M28 128 A72 16 0 0 0 172 128 A58 12 0 0 1 28 128 Z" fill="#3A2F69"/>
+        <path d="M28 128 A72 16 0 0 0 172 128" fill="none" stroke="#3A2F69" stroke-width="3"/>
+        <path d="M28 128 A72 16 0 0 1 172 128" fill="none" stroke="#3A2F69" stroke-width="6"/>
+      </g>
+      <!-- wand -->
+      <g id="wand">
+        <rect x="160" y="62" width="44" height="8" rx="4" fill="#2B2350" transform="rotate(-35 178 66)"/>
+        <rect x="193" y="46" width="11" height="8" rx="3" fill="#fff" transform="rotate(-35 178 66)"/>
+      </g>
+    </svg>
+  </button>
+  <p class="hint" id="hint" aria-live="polite"><span class="pulse">👆 Tap the magic hat!</span></p>
+
+  <p class="lead">Come join us for a little <b>magic show</b> 🎩<br>and some <b>yummy food</b> 🍕🍰</p>
+
+  <section class="card" aria-label="Party details">
+    <div class="row">
+      <div class="ic" style="background:#F0E9FF">📅</div>
+      <div><b>Saturday, 20 December</b><small>Pugazh's birthday is on 27 Dec. We're celebrating a week early!</small></div>
+    </div>
+    <div class="row">
+      <div class="ic" style="background:#FFE6EF">⏰</div>
+      <div><b>5:00 PM – 7:00 PM</b><small>Magic show, then food</small></div>
+    </div>
+    <div class="row">
+      <div class="ic" style="background:#E2F7F4">🏠</div>
+      <div><b>A4 303</b><small>SNN Raj Greenbay</small></div>
+    </div>
+    <div class="row">
+      <div class="ic" style="background:#FFF3D1">🧒</div>
+      <div><b>A party for kids</b><small>For our little friends in Greenbay</small></div>
+    </div>
+  </section>
+
+  <div class="count" id="count" aria-live="off">
+    <div><b id="d">0</b><span>days</span></div>
+    <div><b id="h">0</b><span>hours</span></div>
+    <div><b id="m">0</b><span>mins</span></div>
+    <div><b id="s">0</b><span>secs</span></div>
+  </div>
+  <p class="countnote" id="countnote">until the magic begins ✨</p>
+
+  <button class="btn" id="cal" type="button">📆 Add to calendar</button>
+
+  <footer>
+    We'd love to have your little one with us 💛<br>
+    <span class="from">With love,</span>
+    <b>Swathi Palanivel</b>
+    <b>VigneshKumar Sivanandan</b>
+    <b>&amp; Pugazh SwathiVignesh</b>
+  </footer>
+</main>
+
+<script>
+(function(){
+  // ---- tap the hat ----
+  var stage = document.getElementById('stage');
+  var hint  = document.getElementById('hint');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var colors = ['#7B4BEA','#FF6FA5','#FFC93C','#18B6A6','#FF8A3D'];
+
+  function confetti(){
+    if (reduce || !document.body.animate) return;
+    var r = stage.getBoundingClientRect();
+    var cx = r.left + r.width/2, cy = r.top + r.height*0.45;
+    for (var i=0;i<40;i++){
+      var p = document.createElement('i');
+      p.className='confetti';
+      p.style.background = colors[i%colors.length];
+      document.body.appendChild(p);
+      var a = Math.random()*Math.PI*2, v = 90+Math.random()*170;
+      var dx = Math.cos(a)*v, dy = Math.sin(a)*v - 120;
+      p.animate([
+        {transform:'translate('+cx+'px,'+cy+'px) rotate(0)',opacity:1},
+        {transform:'translate('+(cx+dx)+'px,'+(cy+dy+260)+'px) rotate('+(Math.random()*720)+'deg)',opacity:0}
+      ],{duration:1300+Math.random()*700,easing:'cubic-bezier(.2,.7,.4,1)'}).onfinish = (function(el){return function(){el.remove();};})(p);
+    }
+  }
+
+  stage.addEventListener('click', function(){
+    var popped = stage.classList.toggle('popped');
+    stage.classList.remove('wobble'); void stage.offsetWidth; stage.classList.add('wobble');
+    if (popped){
+      hint.innerHTML = '🐰 Hello! See you on Saturday!';
+      setTimeout(confetti, 250);
+    } else {
+      hint.innerHTML = '<span class="pulse">👆 Tap again!</span>';
+    }
+  });
+
+  // ---- countdown (IST) ----
+  var start = new Date('2026-12-20T17:00:00+05:30').getTime();
+  var end   = new Date('2026-12-20T19:00:00+05:30').getTime();
+  var box = document.getElementById('count'), note = document.getElementById('countnote');
+  function pad(n){return n<10?'0'+n:''+n}
+  function tick(){
+    var now = Date.now();
+    if (now >= end){ box.style.display='none'; note.textContent='Thank you for coming to the party! 💛'; return; }
+    if (now >= start){ box.style.display='none'; note.textContent='🎉 The party is on right now! Come to A4 303'; return; }
+    var t = Math.floor((start-now)/1000);
+    document.getElementById('d').textContent = Math.floor(t/86400);
+    document.getElementById('h').textContent = pad(Math.floor(t%86400/3600));
+    document.getElementById('m').textContent = pad(Math.floor(t%3600/60));
+    document.getElementById('s').textContent = pad(t%60);
+  }
+  tick(); setInterval(tick, 1000);
+
+  // ---- add to calendar (.ics) ----
+  document.getElementById('cal').addEventListener('click', function(){
+    var ics = [
+      'BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//pugazh.in//invite//EN','BEGIN:VEVENT',
+      'UID:pugazh-5th-birthday-20261220@pugazh.in',
+      'DTSTAMP:20261219T000000Z',
+      'DTSTART:20261220T113000Z','DTEND:20261220T133000Z',
+      'SUMMARY:Pugazh\'s 5th birthday party 🎩',
+      'DESCRIPTION:A little magic show and yummy food. A party for kids.',
+      'LOCATION:A4 303\\, SNN Raj Greenbay',
+      'BEGIN:VALARM','TRIGGER:-PT1H','ACTION:DISPLAY','DESCRIPTION:Pugazh\'s party in 1 hour','END:VALARM',
+      'END:VEVENT','END:VCALENDAR'
+    ].join('\r\n');
+    var url = URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));
+    var a = document.createElement('a'); a.href=url; a.download='pugazh-birthday.ics';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){URL.revokeObjectURL(url)}, 2000);
+  });
+})();
+</script>
+</body>
+</html>
